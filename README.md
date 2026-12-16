@@ -27,7 +27,7 @@
 
 - 🎓 **Computer Engineer** based in **Ankara, Türkiye** 🇹🇷
 - 💻 I mostly code in **TypeScript, Go and JavaScript**
-- 🔭 Building **[Terapivakti](https://terapivakti.com)**, an online therapy platform
+- 🔭 Building **[Terapivakti](https://terapivakti.com)**, an online therapy platform, and **[getdunly](https://getdunly.com/en)**, AI employees for businesses
 - ☁️ Shipping on the cloud with **Firebase** and **Docker**
 - 🧩 Also building with **.NET, Angular and C#**
 - 💬 Ask me about **C, Python and web development**
@@ -52,6 +52,8 @@
 
 <p align="center">
   <a href="https://terapivakti.com"><img width="100%" src="./assets/terapivakti.svg" alt="Terapivakti: online therapy platform connecting clients with psychologists and therapists. Built with Angular, Ionic, TypeScript and Firebase." /></a>
+  <br/><br/>
+  <a href="https://getdunly.com/en"><img width="100%" src="./assets/getdunly.svg" alt="getdunly: AI employees for customer messages, sales leads, bookkeeping and research on WhatsApp, web and email. Coming soon." /></a>
 </p>
 
 ---
