@@ -27,7 +27,7 @@
 
 - 🎓 **Computer Engineer** based in **Ankara, Türkiye** 🇹🇷
 - 💻 I mostly code in **TypeScript, Go and JavaScript**
-- 🔭 Working on **[kanguru-kurumsal-web](https://github.com/metehanozbk/kanguru-kurumsal-web)**
+- 🔭 Building **[Terapivakti](https://terapivakti.com)**, an online therapy platform
 - ☁️ Shipping on the cloud with **Firebase** and **Docker**
 - 🧩 Also building with **.NET, Angular and C#**
 - 💬 Ask me about **C, Python and web development**
@@ -44,6 +44,14 @@
   <img src="https://skillicons.dev/icons?i=ts,js,go,python,c,cs,html,css&theme=dark&perline=8" />
   <br/><br/>
   <img src="https://skillicons.dev/icons?i=angular,dotnet,react,nodejs,firebase,docker,git,github,vscode&theme=dark&perline=9" />
+</p>
+
+---
+
+## 🔭 What I'm Building
+
+<p align="center">
+  <a href="https://terapivakti.com"><img width="100%" src="./assets/terapivakti.svg" alt="Terapivakti: online therapy platform connecting clients with psychologists and therapists. Built with Angular, Ionic, TypeScript and Firebase." /></a>
 </p>
 
 ---
