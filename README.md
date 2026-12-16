@@ -64,8 +64,8 @@ const metehan = {
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=metehanozbk&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=false&count_private=true&hide=prs,issues,contribs" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=metehanozbk&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img height="170" src="https://github-readme-stats-orpin-two-88.vercel.app/api?username=metehanozbk&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=false&count_private=true&hide=issues,contribs&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats-orpin-two-88.vercel.app/api/top-langs/?username=metehanozbk&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 ---
