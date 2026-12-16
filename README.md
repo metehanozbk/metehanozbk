@@ -1,28 +1,76 @@
-<h1 align="center">Hi 👋, I'm Metehan</h1>
-<h3 align="center">A passionate full-stack developer from Turkey</h3>
-<img align"right" alt="Coding" width="400" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExdzIxcGZsejA0bXJ4eTI1ZjRjejA4bzduMGZ4NXpjMjQ5OHN2NGN1YSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif">
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=metehanozbk" alt="metehanozbk" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/metehan_ozbk" target="blank"><img src="https://img.shields.io/twitter/follow/metehan_ozbk?logo=twitter&style=for-the-badge" alt="metehan_ozbk" /></a> </p>
-
-- 🌱 I’m currently learning **.NET, Angular ,C#, Docker**
-
-- 💬 Ask me about **C , python**
-
-- 📫 How to reach me **metehanozbek1@gmail.com**
-
-- ⚡ Fun fact **I think I am someone who knows how to look at things analytically and likes to manage the organization.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/metehan_ozbk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="metehan_ozbk" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/metehan-özbek-8b7546263/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="metehan-özbek-8b7546263/" height="30" width="40" /></a>
-<a href="https://instagram.com/metehan.ozbk" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="metehan.ozbk" height="30" width="40" /></a>
+<!-- Header banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Metehan%20%C3%96zbek&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+<!-- Typing animation -->
+<p align="center">
+  <a href="https://github.com/metehanozbk">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=520&lines=Full-Stack+Developer+from+Ankara+%F0%9F%87%B9%F0%9F%87%B7;TypeScript+%E2%80%A2+Go+%E2%80%A2+JavaScript;Building+.NET+%2B+Angular+apps;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=metehanozbk&show_icons=true&locale=en&layout=compact" alt="metehanozbk" /></p>
+<!-- Badges -->
+<p align="center">
+  <a href="mailto:metehanozbek1@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/Metehan_ozbk"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://instagram.com/metehan.ozbk"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=metehanozbk&style=for-the-badge&color=36BCF7&label=PROFILE+VIEWS" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=metehanozbk&show_icons=true&locale=en" alt="metehanozbk" /></p>
+---
+
+### 👨‍💻 About Me
+
+```ts
+const metehan = {
+  role: "Computer Engineer & Full-Stack Developer",
+  location: "Ankara, Türkiye 🇹🇷",
+  code: ["TypeScript", "Go", "JavaScript", "Python", "C", "C#"],
+  currentlyLearning: [".NET", "Angular", "Docker"],
+  askMeAbout: ["C", "Python", "Web development"],
+  superpower: "Analytical thinking & organizing teams",
+};
+```
+
+- 🔭 Working on **[kanguru-kurumsal-web](https://github.com/metehanozbk/kanguru-kurumsal-web)** — a corporate website built with TypeScript
+- 🌱 Leveling up in **.NET, Angular, C# and Docker**
+- 🤝 Open to **collaborations, internships and freelance projects**
+- 📫 Reach me at **metehanozbek1@gmail.com**
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,go,python,c,cs,html,css&theme=dark" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=angular,dotnet,react,nodejs,docker,git,github,vscode&theme=dark" />
+</p>
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [**kanguru-kurumsal-web**](https://github.com/metehanozbk/kanguru-kurumsal-web) | Corporate website | TypeScript |
+| [**cv-app**](https://github.com/metehanozbk/cv-app) | CV / resume builder app | — |
+| [**instagram-analiz**](https://github.com/metehanozbk/instagram-analiz) | Instagram analytics tool | — |
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=metehanozbk&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=false&count_private=true&hide=prs,issues,contribs" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=metehanozbk&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+---
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
+</p>
