@@ -1,12 +1,12 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,40:24283b,75:36bcf7,100:bb9af7&height=230&section=header&text=Metehan%20%C3%96zbek&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Computer%20Engineer&descAlignY=56&descSize=20&animation=twinkling" />
+  <img src="./assets/header.svg" width="100%" alt="Metehan Özbek" />
 </p>
 
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/metehanozbk">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Computer+Engineer+from+Ankara+%F0%9F%87%B9%F0%9F%87%B7;TypeScript+%E2%80%A2+Go+%E2%80%A2+JavaScript;Building+.NET+%2B+Angular+apps;Always+learning%2C+always+shipping+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=9FB4FF&center=true&vCenter=true&width=700&lines=Building+scalable+web+%26+mobile+apps;Cloud+%E2%80%A2+Firebase+%E2%80%A2+Docker;TypeScript+%E2%80%A2+Go+%E2%80%A2+JavaScript;Based+in+Ankara%2C+T%C3%BCrkiye+%F0%9F%87%B9%F0%9F%87%B7" alt="Typing SVG" />
   </a>
 </p>
 
@@ -28,7 +28,8 @@
 - 🎓 **Computer Engineer** based in **Ankara, Türkiye** 🇹🇷
 - 💻 I mostly code in **TypeScript, Go and JavaScript**
 - 🔭 Working on **[kanguru-kurumsal-web](https://github.com/metehanozbk/kanguru-kurumsal-web)**
-- 🌱 Leveling up in **.NET, Angular, C# and Docker**
+- ☁️ Shipping on the cloud with **Firebase** and **Docker**
+- 🧩 Also building with **.NET, Angular and C#**
 - 💬 Ask me about **C, Python and web development**
 - ⚡ Superpower: **analytical thinking & organizing teams**
 - 📫 Reach me at **metehanozbek1@gmail.com**
@@ -42,7 +43,7 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,go,python,c,cs,html,css&theme=dark&perline=8" />
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=angular,dotnet,react,nodejs,docker,git,github,vscode&theme=dark&perline=8" />
+  <img src="https://skillicons.dev/icons?i=angular,dotnet,react,nodejs,firebase,docker,git,github,vscode&theme=dark&perline=9" />
 </p>
 
 ---
