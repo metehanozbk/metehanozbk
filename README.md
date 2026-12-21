@@ -28,6 +28,7 @@
 - 🎓 **Computer Engineer** based in **Ankara, Türkiye** 🇹🇷
 - 💻 I mostly code in **TypeScript, Go and JavaScript**
 - 🔭 Building **[Terapivakti](https://terapivakti.com)**, an online therapy platform, and **[getdunly](https://getdunly.com/en)**, AI employees for businesses
+- 💼 Developing **[Novis Mentorluk](https://novismentorluk.com)**, a student coaching platform, as part of a 4-person team
 - ☁️ Shipping on the cloud with **Firebase** and **Docker**
 - 🧩 Also building with **.NET, Angular and C#**
 - 💬 Ask me about **C, Python and web development**
@@ -54,6 +55,8 @@
   <a href="https://terapivakti.com"><img width="100%" src="./assets/terapivakti.svg" alt="Terapivakti: online therapy platform connecting clients with psychologists and therapists. Built with Angular, Ionic, TypeScript and Firebase." /></a>
   <br/><br/>
   <a href="https://getdunly.com/en"><img width="100%" src="./assets/getdunly.svg" alt="getdunly: AI employees for customer messages, sales leads, bookkeeping and research on WhatsApp, web and email. Coming soon." /></a>
+  <br/><br/>
+  <a href="https://novismentorluk.com"><img width="100%" src="./assets/novis.svg" alt="Novis Mentorluk: student coaching and education management platform for schools, with live video sessions and AI-assisted study plans. Built with Go, React, TypeScript, PostgreSQL and LiveKit." /></a>
 </p>
 
 ---
