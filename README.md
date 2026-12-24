@@ -29,6 +29,7 @@
 - 💻 I mostly code in **TypeScript, Go and JavaScript**
 - 🔭 Building **[Terapivakti](https://terapivakti.com)**, an online therapy platform, and **[getdunly](https://getdunly.com/en)**, AI employees for businesses
 - 💼 Developing **[Novis Mentorluk](https://novismentorluk.com)**, a student coaching platform, as part of a 4-person team
+- 📡 Building **KronaWatch**, a self-hosted uptime monitoring platform for software agencies, with **Go, PostgreSQL and React**
 - ☁️ Shipping on the cloud with **Firebase** and **Docker**
 - 🧩 Also building with **.NET, Angular and C#**
 - 💬 Ask me about **C, Python and web development**
