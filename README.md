@@ -54,6 +54,8 @@ I'm a computer engineer in Ankara, working mostly in TypeScript and Go. Right no
 
 ## Activity
 
+<img src="./assets/city.svg" width="100%" alt="The last year of my GitHub contributions as a round city, one building per day" />
+
 <p align="center">
   <img width="49%" src="https://github-readme-stats-orpin-two-88.vercel.app/api?username=metehanozbk&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&hide=issues,contribs&card_width=450&bg_color=111215&title_color=D9BE8C&icon_color=D9BE8C&text_color=C9C7C1&ring_color=D9BE8C" alt="GitHub stats" />
   <img width="49%" src="https://github-readme-stats-orpin-two-88.vercel.app/api/top-langs/?username=metehanozbk&layout=compact&hide_border=true&langs_count=8&card_width=450&bg_color=111215&title_color=D9BE8C&text_color=C9C7C1" alt="Most used languages" />
