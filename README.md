@@ -2,7 +2,7 @@
   <img src="./assets/header.svg" width="100%" alt="Metehan Özbek, computer engineer in Ankara" />
 </p>
 
-I'm a computer engineer in Ankara, working mostly in TypeScript and Go. Right now I'm building four products: an online therapy platform, AI employees for businesses, a coaching system for schools and an uptime monitor for agencies.
+I'm a computer engineer in Ankara, working mostly in TypeScript and Go. Right now I'm building five products: an online therapy platform, AI employees for businesses, a coaching system for schools, an uptime monitor for agencies and a personal app that turns daily progress into a city.
 
 **Türkçe:** Ankara'da bilgisayar mühendisiyim. Ağırlıklı olarak TypeScript ve Go ile, insanların her gün kullanacağı ürünler geliştiriyorum.
 
@@ -41,6 +41,14 @@ I'm a computer engineer in Ankara, working mostly in TypeScript and Go. Right no
 **KronaWatch** is a self-hosted uptime monitoring platform for software agencies, so they can watch every client's site from their own server.
 
 `Go` `PostgreSQL` `React` · In development
+
+<br/>
+
+<img src="./assets/metropol.svg" width="100%" alt="Metropol: a small skyline where words, books, habits and job applications each have their own place" />
+
+**Metropol** keeps notes, English vocabulary, habits, goals and job applications in one app. Its home screen is a city that grows with your own records, and it runs on your own computer.
+
+`Python` `JavaScript`
 
 ## Open source
 
